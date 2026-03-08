@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow private/admin routes
+Disallow: /admin/
+Disallow: /api/
+Disallow: /admin/login
+Disallow: /customer-portal/
+
+# Sitemap
+Sitemap: https://lilshurface.com/sitemap.xml

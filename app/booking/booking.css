@@ -1,0 +1,13 @@
+.progress-bar {
+  transition: width 0.5s ease-in-out;
+}
+.progress-step-1 {
+  width: 0%;
+}
+.progress-step-2 {
+  width: 50%;
+}
+.progress-step-3 {
+  width: 100%;
+}
+
